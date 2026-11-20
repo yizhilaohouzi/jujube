@@ -10,6 +10,81 @@
     },
     "items": [
         {
+            "id": "https://www.jujubemonster.com/rabbit-rabbit.html",
+            "url": "https://www.jujubemonster.com/rabbit-rabbit.html",
+            "title": "Rabbit, Rabbit",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/179/gallery/silly-rabbit.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/179/gallery/silly-rabbit-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/179/gallery/holorabbit.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/179/gallery/holorabbit-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/179/gallery/rabbitsword.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/179/gallery/rabbitsword-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/179/gallery/blockyrabbit.jpg\" data-size=\"2800x3721\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/179/gallery/blockyrabbit-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/179/bunnygirlboss.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "ai-art"
+            ],
+            "date_published": "2026-11-20T07:56:41-08:00",
+            "date_modified": "2026-11-20T07:56:41-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/cats-of-the-week-13.html",
+            "url": "https://www.jujubemonster.com/cats-of-the-week-13.html",
+            "title": "Cats of the Week",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/178/gallery/animegirlcat.jpg\" data-size=\"1216x1616\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/178/gallery/animegirlcat-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/178/gallery/dreamlike1.png\" data-size=\"576x764\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/178/gallery/dreamlike1-thumbnail.png\" alt=\"\" width=\"576\" height=\"764\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/178/gallery/girltoy.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/178/gallery/girltoy-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/178/gallery/eyesmany.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/178/gallery/eyesmany-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/178/patterncat.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "cat"
+            ],
+            "date_published": "2026-11-20T07:53:14-08:00",
+            "date_modified": "2026-11-20T07:53:14-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/orchids-in-all-shades.html",
+            "url": "https://www.jujubemonster.com/orchids-in-all-shades.html",
+            "title": "Orchids In All Shades",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/177/gallery/blueorchid.png\" data-size=\"792x792\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/177/gallery/blueorchid-thumbnail.png\" alt=\"\" width=\"720\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/177/gallery/flowershadow.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/177/gallery/flowershadow-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/177/gallery/butterlfiesflower.png\" data-size=\"684x908\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/177/gallery/butterlfiesflower-thumbnail.png\" alt=\"\" width=\"684\" height=\"908\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/177/gallery/orchid1.png\" data-size=\"792x1051\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/177/gallery/orchid1-thumbnail.png\" alt=\"\" width=\"720\" height=\"955\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/177/orchid3.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "ai-art"
+            ],
+            "date_published": "2026-11-20T07:52:02-08:00",
+            "date_modified": "2026-11-20T07:52:02-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/naughty-dragons.html",
+            "url": "https://www.jujubemonster.com/naughty-dragons.html",
+            "title": "Naughty Dragons",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/176/gallery/funnydragon.jpg\" data-size=\"2160x2871\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/176/gallery/funnydragon-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/176/gallery/bobhatdragon.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/176/gallery/bobhatdragon-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/176/gallery/swimmingdragon.png\" data-size=\"576x765\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/176/gallery/swimmingdragon-thumbnail.png\" alt=\"\" width=\"576\" height=\"765\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/176/gallery/bustdragon.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/176/gallery/bustdragon-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/176/funnydragon.jpg",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "ai-art"
+            ],
+            "date_published": "2026-11-20T07:49:47-08:00",
+            "date_modified": "2026-11-20T07:49:47-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/all-the-strange-faces.html",
+            "url": "https://www.jujubemonster.com/all-the-strange-faces.html",
+            "title": "All the Strange Faces",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/crazy1.png\" data-size=\"641x864\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/crazy1-thumbnail.png\" alt=\"\" width=\"641\" height=\"864\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/crazy2.png\" data-size=\"736x992\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/crazy2-thumbnail.png\" alt=\"\" width=\"720\" height=\"970\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/alieneye.png\" data-size=\"720x720\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/alieneye-thumbnail.png\" alt=\"\" width=\"720\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/bigeye.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/bigeye-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/teeth.png\" data-size=\"542x720\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/teeth-thumbnail.png\" alt=\"\" width=\"542\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/175/gallery/shockface.png\" data-size=\"928x1232\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/175/gallery/shockface-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/175/brokenbeauty2.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "ai-art"
+            ],
+            "date_published": "2026-11-20T07:46:35-08:00",
+            "date_modified": "2026-11-20T07:46:35-08:00"
+        },
+        {
             "id": "https://www.jujubemonster.com/on-the-horse-of-officer-fang.html",
             "url": "https://www.jujubemonster.com/on-the-horse-of-officer-fang.html",
             "title": "On the Horse of Officer Fang",
@@ -86,83 +161,6 @@
             ],
             "date_published": "2026-10-26T18:14:40-07:00",
             "date_modified": "2026-10-26T18:14:40-07:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/dragons-deliver.html",
-            "url": "https://www.jujubemonster.com/dragons-deliver.html",
-            "title": "Dragons Deliver",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/169/gallery/jujubecoffeedragon.jpg\" data-size=\"1616x1216\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/169/gallery/jujubecoffeedragon-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"542\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/169/gallery/jujubecoffeedragon.png\" data-size=\"1008x759\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/169/gallery/jujubecoffeedragon-thumbnail.png\" alt=\"\" width=\"720\" height=\"542\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/169/gallery/dragonsushi.jpg\" data-size=\"3232x2432\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/169/gallery/dragonsushi-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"542\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/169/gallery/lunchvisitor.jpg\" data-size=\"1872x2488\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/169/gallery/lunchvisitor-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n</div></div>",
-            "image": "https://www.jujubemonster.com/media/posts/169/jujubecoffeedragon.jpg",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "ai-art"
-            ],
-            "date_published": "2026-10-26T18:12:24-07:00",
-            "date_modified": "2026-10-26T18:12:24-07:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/cats-of-the-week-11.html",
-            "url": "https://www.jujubemonster.com/cats-of-the-week-11.html",
-            "title": "Cats of the Week",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/168/gallery/coffeecat.jpg\" data-size=\"2880x2880\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/168/gallery/coffeecat-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/168/gallery/cyborggirlccat.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/168/gallery/cyborggirlccat-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/168/gallery/messychalk.jpg\" data-size=\"1400x1861\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/168/gallery/messychalk-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/168/gallery/grok-image-621ebcee-51e4-4eee-96f5-e0235cac9ec0.jpg\" data-size=\"2200x1655\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/168/gallery/grok-image-621ebcee-51e4-4eee-96f5-e0235cac9ec0-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"542\"></a></figure>\n</div></div>\n<p><a href=\"https://x.com/JujubeTing/status/2114010274554347719?s=20\" class=\"post__image\" target=\"_blank\" rel=\"noopener noreferrer\"><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/168/wrongtail-2.png\" alt=\"\" width=\"400\" height=\"301\"></figure></a></p>",
-            "image": "https://www.jujubemonster.com/media/posts/168/orangehaircat.jpg",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "cat"
-            ],
-            "date_published": "2026-10-26T18:09:49-07:00",
-            "date_modified": "2026-10-26T18:09:49-07:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/ennui.html",
-            "url": "https://www.jujubemonster.com/ennui.html",
-            "title": "Ennui",
-            "summary": "He often expressed A curious wish, To be interchangeably Man and fish; To nibble the bait Off the hook, Said he, And then slip away Like a ghost In the sea. -- Marianne Moore",
-            "content_html": "<p>He often expressed <br>A curious wish, <br>To be interchangeably <br>Man and fish; <br>To nibble the bait <br>Off the hook, <br>Said he, <br>And then slip away <br>Like a ghost In the sea. </p>\n<p>-- Marianne Moore</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/167/fishman.png\" alt=\"\" width=\"500\" height=\"377\"></figure>",
-            "image": "https://www.jujubemonster.com/media/posts/167/fishman-2.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "poetry"
-            ],
-            "date_published": "2026-10-24T08:06:54-07:00",
-            "date_modified": "2026-10-24T08:06:54-07:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/cute.html",
-            "url": "https://www.jujubemonster.com/cute.html",
-            "title": "Cute ... ?",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/hornscute.png\" data-size=\"684x908\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/hornscute-thumbnail.png\" alt=\"\" width=\"684\" height=\"908\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/monsterbot.jpg\" data-size=\"1689x2244\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/monsterbot-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/mouseglasses.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/mouseglasses-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/nijaskull.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/nijaskull-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/stripfish.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/stripfish-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/rabbitcoffee.png\" data-size=\"576x765\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/rabbitcoffee-thumbnail.png\" alt=\"\" width=\"576\" height=\"765\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/goat-2.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/goat-2-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/166/gallery/pumpkinskull.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/166/gallery/pumpkinskull-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n</div></div>",
-            "image": "https://www.jujubemonster.com/media/posts/166/candid.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "ai-art"
-            ],
-            "date_published": "2026-10-23T16:13:26-07:00",
-            "date_modified": "2026-10-23T16:15:49-07:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/theres-a-certain-slant-of-light.html",
-            "url": "https://www.jujubemonster.com/theres-a-certain-slant-of-light.html",
-            "title": "There&#x27;s a Certain Slant of Light",
-            "summary": "There's a certain Slant of light, Winter Afternoons - That oppresses, like the Heft Of Cathedral Tunes - Heavenly Hurt, it gives us - We can find no scar, But internal difference - Where the Meanings, are - — Emily Dickinson",
-            "content_html": "<p>There's a certain Slant of light, <br>Winter Afternoons - <br>That oppresses, like the Heft <br>Of Cathedral Tunes - </p>\n<p>Heavenly Hurt, it gives us - <br>We can find no scar, <br>But internal difference - <br>Where the Meanings, are -</p>\n<p>— Emily Dickinson</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/165/lightwoman-2.png\" alt=\"\" width=\"500\" height=\"663\"></figure>",
-            "image": "https://www.jujubemonster.com/media/posts/165/lightwoman.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "poetry"
-            ],
-            "date_published": "2026-10-18T12:15:41-07:00",
-            "date_modified": "2026-10-18T12:15:41-07:00"
         }
     ]
 }
