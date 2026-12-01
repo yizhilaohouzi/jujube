@@ -3,12 +3,39 @@
     <title>jujube monster</title>
     <link href="https://www.jujubemonster.com/feed.xml" rel="self" />
     <link href="https://www.jujubemonster.com" />
-    <updated>2026-11-20T07:56:41-08:00</updated>
+    <updated>2026-11-20T17:07:35-08:00</updated>
     <author>
         <name>Jujube</name>
     </author>
     <id>https://www.jujubemonster.com</id>
 
+    <entry>
+        <title>Death Is A Dialogue Between</title>
+        <author>
+            <name>Jujube</name>
+        </author>
+        <link href="https://www.jujubemonster.com/death-is-a-dialogue-between.html"/>
+        <id>https://www.jujubemonster.com/death-is-a-dialogue-between.html</id>
+        <media:content url="https://www.jujubemonster.com/media/posts/180/beautyskull1.png" medium="image" />
+            <category term="poetry"/>
+
+        <updated>2026-11-20T17:07:35-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://www.jujubemonster.com/media/posts/180/beautyskull1.png" alt="" />
+                    Death is a dialogue between The spirit and the dust. “Dissolve,” says Death. The Spirit, “Sir, I have another trust.” Death doubts it, argues from the ground. The Spirit turns away, Just laying off, for evidence, An overcoat of clay. -- Emily Dickinson
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://www.jujubemonster.com/media/posts/180/beautyskull1.png" class="type:primaryImage" alt="" /></p>
+                <p class="wp-block-paragraph">Death is a dialogue between<br>The spirit and the dust.<br>“Dissolve,” says Death. The Spirit, “Sir,<br>I have another trust.”</p>
+<p class="wp-block-paragraph">Death doubts it, argues from the ground.<br>The Spirit turns away,<br>Just laying off, for evidence,<br>An overcoat of clay.</p>
+<p>-- Emily Dickinson</p>
+<figure class="post__image"><img loading="lazy"  src="https://www.jujubemonster.com/media/posts/180/beautyskull1-2.png" alt="" width="500" height="664"></figure>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Rabbit, Rabbit</title>
         <author>
@@ -234,31 +261,6 @@
                 <p>We are the hollow men <br>We are the stuffed men <br>Leaning together <br>Headpiece filled with straw. Alas! <br>Our dried voices, when <br>We whisper together <br>Are quiet and meaningless <br>As wind in dry grass <br>… … <br>Shape without form, shade without colour. <br>Paralysed force, gesture without motion</p>
 <p>-- T. S. Eliot</p>
 <figure class="post__image"><img loading="lazy"  src="https://www.jujubemonster.com/media/posts/171/twoscarecrows.png" alt="" width="864" height="651"></figure>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Monsters Inc.</title>
-        <author>
-            <name>Jujube</name>
-        </author>
-        <link href="https://www.jujubemonster.com/monsters-inc.html"/>
-        <id>https://www.jujubemonster.com/monsters-inc.html</id>
-        <media:content url="https://www.jujubemonster.com/media/posts/170/aliencoffeejujube.png" medium="image" />
-            <category term="ai-art"/>
-
-        <updated>2026-10-26T18:14:40-07:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://www.jujubemonster.com/media/posts/170/aliencoffeejujube.png" class="type:primaryImage" alt="" /></p>
-                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/170/gallery/freaky.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/170/gallery/freaky-thumbnail.png" alt="" width="648" height="860"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/170/gallery/aliencoffeejujube.png" data-size="864x651"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/170/gallery/aliencoffeejujube-thumbnail.png" alt="" width="720" height="543"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/170/gallery/bizzarcoffee.png" data-size="792x597"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/170/gallery/bizzarcoffee-thumbnail.png" alt="" width="720" height="543"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/170/gallery/trippywave.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/170/gallery/trippywave-thumbnail.png" alt="" width="648" height="860"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/170/gallery/teeth2.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/170/gallery/teeth2-thumbnail.png" alt="" width="648" height="860"></a></figure>
-</div></div>
             ]]>
         </content>
     </entry>

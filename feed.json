@@ -10,6 +10,22 @@
     },
     "items": [
         {
+            "id": "https://www.jujubemonster.com/death-is-a-dialogue-between.html",
+            "url": "https://www.jujubemonster.com/death-is-a-dialogue-between.html",
+            "title": "Death Is A Dialogue Between",
+            "summary": "Death is a dialogue between The spirit and the dust. “Dissolve,” says Death. The Spirit, “Sir, I have another trust.” Death doubts it, argues from the ground. The Spirit turns away, Just laying off, for evidence, An overcoat of clay. -- Emily Dickinson",
+            "content_html": "<p class=\"wp-block-paragraph\">Death is a dialogue between<br>The spirit and the dust.<br>“Dissolve,” says Death. The Spirit, “Sir,<br>I have another trust.”</p>\n<p class=\"wp-block-paragraph\">Death doubts it, argues from the ground.<br>The Spirit turns away,<br>Just laying off, for evidence,<br>An overcoat of clay.</p>\n<p>-- Emily Dickinson</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/180/beautyskull1-2.png\" alt=\"\" width=\"500\" height=\"664\"></figure>",
+            "image": "https://www.jujubemonster.com/media/posts/180/beautyskull1.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "poetry"
+            ],
+            "date_published": "2026-11-20T17:07:35-08:00",
+            "date_modified": "2026-11-20T17:07:35-08:00"
+        },
+        {
             "id": "https://www.jujubemonster.com/rabbit-rabbit.html",
             "url": "https://www.jujubemonster.com/rabbit-rabbit.html",
             "title": "Rabbit, Rabbit",
@@ -146,21 +162,6 @@
             ],
             "date_published": "2026-11-01T11:43:22-08:00",
             "date_modified": "2026-11-01T11:43:22-08:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/monsters-inc.html",
-            "url": "https://www.jujubemonster.com/monsters-inc.html",
-            "title": "Monsters Inc.",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/170/gallery/freaky.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/170/gallery/freaky-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/170/gallery/aliencoffeejujube.png\" data-size=\"864x651\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/170/gallery/aliencoffeejujube-thumbnail.png\" alt=\"\" width=\"720\" height=\"543\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/170/gallery/bizzarcoffee.png\" data-size=\"792x597\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/170/gallery/bizzarcoffee-thumbnail.png\" alt=\"\" width=\"720\" height=\"543\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/170/gallery/trippywave.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/170/gallery/trippywave-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/170/gallery/teeth2.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/170/gallery/teeth2-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n</div></div>",
-            "image": "https://www.jujubemonster.com/media/posts/170/aliencoffeejujube.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "ai-art"
-            ],
-            "date_published": "2026-10-26T18:14:40-07:00",
-            "date_modified": "2026-10-26T18:14:40-07:00"
         }
     ]
 }
