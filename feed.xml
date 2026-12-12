@@ -3,12 +3,90 @@
     <title>jujube monster</title>
     <link href="https://www.jujubemonster.com/feed.xml" rel="self" />
     <link href="https://www.jujubemonster.com" />
-    <updated>2026-12-01T10:05:36-08:00</updated>
+    <updated>2026-12-12T09:05:55-08:00</updated>
     <author>
         <name>Jujube</name>
     </author>
     <id>https://www.jujubemonster.com</id>
 
+    <entry>
+        <title>To-Night</title>
+        <author>
+            <name>Jujube</name>
+        </author>
+        <link href="https://www.jujubemonster.com/to-night.html"/>
+        <id>https://www.jujubemonster.com/to-night.html</id>
+        <media:content url="https://www.jujubemonster.com/media/posts/187/starynight-2.jpg" medium="image" />
+            <category term="poetry"/>
+
+        <updated>2026-12-12T09:05:55-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://www.jujubemonster.com/media/posts/187/starynight-2.jpg" alt="" />
+                    The moon is a curving flower of gold, The sky is still and blue; The moon was made for the sky to hold, And I for you. The moon is a flower without a stem, The sky is luminous; Eternity was made for them, To-night&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://www.jujubemonster.com/media/posts/187/starynight-2.jpg" class="type:primaryImage" alt="" /></p>
+                <p>The moon is a curving flower of gold,<br>The sky is still and blue;<br>The moon was made for the sky to hold,<br>And I for you.</p>
+<p>The moon is a flower without a stem,<br>The sky is luminous;<br>Eternity was made for them,<br>To-night for us. </p>
+<p>-- Sara Teasdale</p>
+<figure class="post__image"><img loading="lazy"  src="https://www.jujubemonster.com/media/posts/187/starynight.jpg" alt="" width="500" height="665"></figure>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Faces to Remember</title>
+        <author>
+            <name>Jujube</name>
+        </author>
+        <link href="https://www.jujubemonster.com/faces-to-remember.html"/>
+        <id>https://www.jujubemonster.com/faces-to-remember.html</id>
+        <media:content url="https://www.jujubemonster.com/media/posts/186/Ku-Lou.png" medium="image" />
+            <category term="ai-art"/>
+
+        <updated>2026-12-12T09:01:47-08:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://www.jujubemonster.com/media/posts/186/Ku-Lou.png" class="type:primaryImage" alt="" /></p>
+                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/186/gallery/intense.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/186/gallery/intense-thumbnail.png" alt="" width="648" height="860"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/186/gallery/Ku-Lou.png" data-size="576x765"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/186/gallery/Ku-Lou-thumbnail.png" alt="" width="576" height="765"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/186/gallery/treasure.png" data-size="597x792"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/186/gallery/treasure-thumbnail.png" alt="" width="597" height="792"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/186/gallery/foxy2.png" data-size="576x764"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/186/gallery/foxy2-thumbnail.png" alt="" width="576" height="764"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/186/gallery/exface.png" data-size="928x1232"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/186/gallery/exface-thumbnail.png" alt="" width="720" height="956"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Cats of the Week</title>
+        <author>
+            <name>Jujube</name>
+        </author>
+        <link href="https://www.jujubemonster.com/cats-of-the-week-14.html"/>
+        <id>https://www.jujubemonster.com/cats-of-the-week-14.html</id>
+        <media:content url="https://www.jujubemonster.com/media/posts/185/fashionglasscat.png" medium="image" />
+            <category term="cat"/>
+
+        <updated>2026-12-12T09:00:50-08:00</updated>
+            <summary></summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://www.jujubemonster.com/media/posts/185/fashionglasscat.png" class="type:primaryImage" alt="" /></p>
+                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/catrug.png" data-size="576x765"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/catrug-thumbnail.png" alt="" width="576" height="765"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/forward.png" data-size="720x956"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/forward-thumbnail.png" alt="" width="720" height="956"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/gothiccatoil.jpg" data-size="2160x2871"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/gothiccatoil-thumbnail.jpg" alt="" width="720" height="957"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/notupcat.png" data-size="864x651"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/notupcat-thumbnail.png" alt="" width="720" height="543"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/fashionglasscat.png" data-size="542x720"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/fashionglasscat-thumbnail.png" alt="" width="542" height="720"></a></figure>
+<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/185/gallery/ghostly.jpg" data-size="2016x2679"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/185/gallery/ghostly-thumbnail.jpg" alt="" width="720" height="957"></a></figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Tides</title>
         <author>
@@ -184,84 +262,6 @@
 <figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/177/gallery/butterlfiesflower.png" data-size="684x908"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/177/gallery/butterlfiesflower-thumbnail.png" alt="" width="684" height="908"></a></figure>
 <figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/177/gallery/orchid1.png" data-size="792x1051"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/177/gallery/orchid1-thumbnail.png" alt="" width="720" height="955"></a></figure>
 </div></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Naughty Dragons</title>
-        <author>
-            <name>Jujube</name>
-        </author>
-        <link href="https://www.jujubemonster.com/naughty-dragons.html"/>
-        <id>https://www.jujubemonster.com/naughty-dragons.html</id>
-        <media:content url="https://www.jujubemonster.com/media/posts/176/funnydragon.jpg" medium="image" />
-            <category term="ai-art"/>
-
-        <updated>2026-11-20T07:49:47-08:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://www.jujubemonster.com/media/posts/176/funnydragon.jpg" class="type:primaryImage" alt="" /></p>
-                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/176/gallery/funnydragon.jpg" data-size="2160x2871"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/176/gallery/funnydragon-thumbnail.jpg" alt="" width="720" height="957"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/176/gallery/bobhatdragon.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/176/gallery/bobhatdragon-thumbnail.png" alt="" width="648" height="860"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/176/gallery/swimmingdragon.png" data-size="576x765"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/176/gallery/swimmingdragon-thumbnail.png" alt="" width="576" height="765"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/176/gallery/bustdragon.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/176/gallery/bustdragon-thumbnail.png" alt="" width="648" height="860"></a></figure>
-</div></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>All the Strange Faces</title>
-        <author>
-            <name>Jujube</name>
-        </author>
-        <link href="https://www.jujubemonster.com/all-the-strange-faces.html"/>
-        <id>https://www.jujubemonster.com/all-the-strange-faces.html</id>
-        <media:content url="https://www.jujubemonster.com/media/posts/175/brokenbeauty2.png" medium="image" />
-            <category term="ai-art"/>
-
-        <updated>2026-11-20T07:46:35-08:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://www.jujubemonster.com/media/posts/175/brokenbeauty2.png" class="type:primaryImage" alt="" /></p>
-                <div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="2" data-is-empty="false">
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/crazy1.png" data-size="641x864"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/crazy1-thumbnail.png" alt="" width="641" height="864"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/crazy2.png" data-size="736x992"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/crazy2-thumbnail.png" alt="" width="720" height="970"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/alieneye.png" data-size="720x720"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/alieneye-thumbnail.png" alt="" width="720" height="720"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/bigeye.png" data-size="648x860"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/bigeye-thumbnail.png" alt="" width="648" height="860"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/teeth.png" data-size="542x720"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/teeth-thumbnail.png" alt="" width="542" height="720"></a></figure>
-<figure class="gallery__item"><a href="https://www.jujubemonster.com/media/posts/175/gallery/shockface.png" data-size="928x1232"><img loading="lazy" src="https://www.jujubemonster.com/media/posts/175/gallery/shockface-thumbnail.png" alt="" width="720" height="956"></a></figure>
-</div></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>On the Horse of Officer Fang</title>
-        <author>
-            <name>Jujube</name>
-        </author>
-        <link href="https://www.jujubemonster.com/on-the-horse-of-officer-fang.html"/>
-        <id>https://www.jujubemonster.com/on-the-horse-of-officer-fang.html</id>
-        <media:content url="https://www.jujubemonster.com/media/posts/174/horserun.png" medium="image" />
-            <category term="poetry"/>
-
-        <updated>2026-11-07T15:09:32-08:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://www.jujubemonster.com/media/posts/174/horserun.png" alt="" />
-                    A famed horse from Ferghana stock, Its lean bones shaped in sharp ridges. Its ears erect like blades of split bamboo, Its four hooves fly light as if riding the wind. No distance is too vast for it to cross; One could entrust it with&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://www.jujubemonster.com/media/posts/174/horserun.png" class="type:primaryImage" alt="" /></p>
-                <p>A famed horse from Ferghana stock, <br>Its lean bones shaped in sharp ridges. <br>Its ears erect like blades of split bamboo, <br>Its four hooves fly light as if riding the wind. </p>
-<p>No distance is too vast for it to cross; <br>One could entrust it with life and death.  <br>With such valiant swiftness, <br>It could roam unhindered for ten thousand miles.</p>
-<p>胡马大宛名，锋棱瘦骨成。 <br>竹批双耳峻，风入四蹄轻。 <br>所向无空阔，真堪托死生。 <br>骁腾有如此，万里可横行。</p>
-<p>-- Du Fu 杜甫 (712-770)</p>
-<figure class="post__image"><img loading="lazy"  src="https://www.jujubemonster.com/media/posts/174/horserun-2.png" alt="" width="500" height="377"></figure>
             ]]>
         </content>
     </entry>
