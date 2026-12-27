@@ -10,6 +10,52 @@
     },
     "items": [
         {
+            "id": "https://www.jujubemonster.com/eyes.html",
+            "url": "https://www.jujubemonster.com/eyes.html",
+            "title": "Eyes",
+            "summary": "O strange devices that alone divide The seer from the seen— The very highway of earth’s pomp and pride That lies between The traveller and the cheating, sweet delight Of where he longs to be, But which, bound hand and foot, he, close on night,&hellip;",
+            "content_html": "<p>O strange devices that alone divide<br>The seer from the seen—<br>The very highway of earth’s pomp and pride<br>That lies between<br>The traveller and the cheating, sweet delight<br>Of where he longs to be,<br>But which, bound hand and foot, he, close on night,<br>Can only see.</p>\n<p>-- Walter de la Mare</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/193/extrface.png\" alt=\"\" width=\"500\" height=\"677\"></figure>",
+            "image": "https://www.jujubemonster.com/media/posts/193/extrface-2.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "poetry"
+            ],
+            "date_published": "2026-12-27T15:05:09-08:00",
+            "date_modified": "2026-12-27T15:05:09-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/cats-of-the-week-15.html",
+            "url": "https://www.jujubemonster.com/cats-of-the-week-15.html",
+            "title": "Cats of the Week",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/192/gallery/bwcat.png\" data-size=\"792x990\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/192/gallery/bwcat-thumbnail.png\" alt=\"\" width=\"720\" height=\"900\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/192/gallery/cozysundaymorning.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/192/gallery/cozysundaymorning-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/192/gallery/sundaymorning.png\" data-size=\"720x900\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/192/gallery/sundaymorning-thumbnail.png\" alt=\"\" width=\"720\" height=\"900\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/192/gallery/warmthcat.png\" data-size=\"576x720\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/192/gallery/warmthcat-thumbnail.png\" alt=\"\" width=\"576\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/192/gallery/messylinescat.png\" data-size=\"576x720\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/192/gallery/messylinescat-thumbnail.png\" alt=\"\" width=\"576\" height=\"720\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/192/messylinescat.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "cat"
+            ],
+            "date_published": "2026-12-27T15:02:43-08:00",
+            "date_modified": "2026-12-27T15:02:43-08:00"
+        },
+        {
+            "id": "https://www.jujubemonster.com/skeletons-out.html",
+            "url": "https://www.jujubemonster.com/skeletons-out.html",
+            "title": "Skeletons Out",
+            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/191/gallery/skullviolindance.png\" data-size=\"720x900\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/191/gallery/skullviolindance-thumbnail.png\" alt=\"\" width=\"720\" height=\"900\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/191/gallery/skullaccordian.png\" data-size=\"720x900\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/191/gallery/skullaccordian-thumbnail.png\" alt=\"\" width=\"720\" height=\"900\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/191/gallery/skullbase.png\" data-size=\"648x810\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/191/gallery/skullbase-thumbnail.png\" alt=\"\" width=\"648\" height=\"810\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/191/gallery/skullviolin.png\" data-size=\"720x900\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/191/gallery/skullviolin-thumbnail.png\" alt=\"\" width=\"720\" height=\"900\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/191/gallery/skullart.png\" data-size=\"864x651\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/191/gallery/skullart-thumbnail.png\" alt=\"\" width=\"720\" height=\"543\"></a></figure>\n</div></div>",
+            "image": "https://www.jujubemonster.com/media/posts/191/skullaccordian.png",
+            "author": {
+                "name": "Jujube"
+            },
+            "tags": [
+                   "ai-art"
+            ],
+            "date_published": "2026-12-22T06:52:16-08:00",
+            "date_modified": "2026-12-22T06:52:16-08:00"
+        },
+        {
             "id": "https://www.jujubemonster.com/dragons-from-afar.html",
             "url": "https://www.jujubemonster.com/dragons-from-afar.html",
             "title": "Dragons From Afar",
@@ -116,52 +162,6 @@
             ],
             "date_published": "2026-12-01T10:05:36-08:00",
             "date_modified": "2026-12-01T10:05:36-08:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/revealing.html",
-            "url": "https://www.jujubemonster.com/revealing.html",
-            "title": "Revealing",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/gothicwoman.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/gothicwoman-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/crownreddress.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/crownreddress-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/beastred.jpg\" data-size=\"2432x3232\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/beastred-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/redhairskull.jpg\" data-size=\"1216x1616\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/redhairskull-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/shoulderback.png\" data-size=\"792x1051\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/shoulderback-thumbnail.png\" alt=\"\" width=\"720\" height=\"955\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/182/gallery/punkgirl.png\" data-size=\"792x1051\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/182/gallery/punkgirl-thumbnail.png\" alt=\"\" width=\"720\" height=\"955\"></a></figure>\n</div></div>",
-            "image": "https://www.jujubemonster.com/media/posts/182/punkgirl.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "ai-art"
-            ],
-            "date_published": "2026-12-01T09:55:30-08:00",
-            "date_modified": "2026-12-01T09:55:30-08:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/cuteness-overflow.html",
-            "url": "https://www.jujubemonster.com/cuteness-overflow.html",
-            "title": "Cuteness Overflow",
-            "content_html": "<div class=\"gallery-wrapper\"><div class=\"gallery\" data-translation=\"Add images\" data-columns=\"2\" data-is-empty=\"false\">\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/fiercedog.jpg\" data-size=\"1600x2126\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/fiercedog-thumbnail.jpg\" alt=\"\" width=\"720\" height=\"957\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/cutemouse.png\" data-size=\"648x860\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/cutemouse-thumbnail.png\" alt=\"\" width=\"648\" height=\"860\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/turkeysurviver.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/turkeysurviver-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/celebratedec.png\" data-size=\"936x936\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/celebratedec-thumbnail.png\" alt=\"\" width=\"720\" height=\"720\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/benevolent.png\" data-size=\"684x908\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/benevolent-thumbnail.png\" alt=\"\" width=\"684\" height=\"908\"></a></figure>\n<figure class=\"gallery__item\"><a href=\"https://www.jujubemonster.com/media/posts/181/gallery/beginning.png\" data-size=\"720x956\"><img loading=\"lazy\" src=\"https://www.jujubemonster.com/media/posts/181/gallery/beginning-thumbnail.png\" alt=\"\" width=\"720\" height=\"956\"></a></figure>\n</div></div>",
-            "image": "https://www.jujubemonster.com/media/posts/181/queenofhearts.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "ai-art"
-            ],
-            "date_published": "2026-12-01T09:53:23-08:00",
-            "date_modified": "2026-12-01T09:53:23-08:00"
-        },
-        {
-            "id": "https://www.jujubemonster.com/death-is-a-dialogue-between.html",
-            "url": "https://www.jujubemonster.com/death-is-a-dialogue-between.html",
-            "title": "Death Is A Dialogue Between",
-            "summary": "Death is a dialogue between The spirit and the dust. “Dissolve,” says Death. The Spirit, “Sir, I have another trust.” Death doubts it, argues from the ground. The Spirit turns away, Just laying off, for evidence, An overcoat of clay. -- Emily Dickinson",
-            "content_html": "<p class=\"wp-block-paragraph\">Death is a dialogue between<br>The spirit and the dust.<br>“Dissolve,” says Death. The Spirit, “Sir,<br>I have another trust.”</p>\n<p class=\"wp-block-paragraph\">Death doubts it, argues from the ground.<br>The Spirit turns away,<br>Just laying off, for evidence,<br>An overcoat of clay.</p>\n<p>-- Emily Dickinson</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://www.jujubemonster.com/media/posts/180/beautyskull1-2.png\" alt=\"\" width=\"500\" height=\"664\"></figure>",
-            "image": "https://www.jujubemonster.com/media/posts/180/beautyskull1.png",
-            "author": {
-                "name": "Jujube"
-            },
-            "tags": [
-                   "poetry"
-            ],
-            "date_published": "2026-11-20T17:07:35-08:00",
-            "date_modified": "2026-11-20T17:07:35-08:00"
         }
     ]
 }
